@@ -27,7 +27,7 @@ wget <grimd release>
 This will download the binary to ```~/grim``` which will be grimd's working directory. First, lets setup file permissions for grimd, by running the following.
 
 ```
-chmod a+x ./grimd
+chmod a+x ./grimd_linux_x64
 ```
 
 Setup is pretty much complete, the only thing left to do is run grimd and let it generate the default configuration and download the blocklists, but lets set it up as a systemd service so it automatically restarts and updates when starting automatically.
