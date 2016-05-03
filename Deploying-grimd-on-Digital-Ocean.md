@@ -11,7 +11,7 @@ After your droplet is deployed and ready to go, ssh in and lets do some initial 
 ```
 apt-get update
 apt-get upgrade
-apt-get install ufw nano -y
+apt-get install nano -y
 ```
 
 # Installing grimd
