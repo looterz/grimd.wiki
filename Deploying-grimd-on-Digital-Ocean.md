@@ -66,3 +66,7 @@ Save, and now you can start, stop, restart and run status commands on the grimd 
 ```
 service grimd start
 ```
+
+# Security
+
+Now that grimd is setup on your droplet, it's recommended to [secure](https://github.com/looterz/grimd/wiki/Securing-grimd-on-linux) the installation from non-whitelisted clients.
