@@ -1,6 +1,7 @@
 # Digital Ocean Deployment
 
-Deploying grimd on digital ocean is incredibly easy. In this guide, I will be using a [Digital Ocean $5/m](https://m.do.co/c/e7ab6ddccf33) droplet and Debian 8.3 x64, although any linux distribution will work just fine.
+Deploying grimd on digital ocean is incredibly easy. 
+In this guide, I will be using a [Digital Ocean $5/m](https://m.do.co/c/e7ab6ddccf33) droplet and Debian 8.3 x64, although any linux distribution will work just fine.
 
 # Installing Requirements
 
