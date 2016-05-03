@@ -1,5 +1,3 @@
-# Securing grimd on linux
-
 The recommended way to harden access to the grimd server is to only allow connections from clients you trust, mainly because public dns servers are hit by penetration testers and hackers regularly to scout for vulnerabilities.
 
 # Installing Requirements
