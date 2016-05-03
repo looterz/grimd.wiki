@@ -28,7 +28,7 @@ This will download the binary to ```~/grim``` which will be grimd's working dire
 chmod a+x ./grimd_linux_x64
 ```
 
-Setup is pretty much complete, the only thing left to do is run grimd and let it generate the default configuration and download the blocklists, but lets set it up as a systemd service so it automatically restarts and updates when starting automatically.
+Setup is pretty much complete, the only thing left to do is run grimd and let it generate the default configuration and download the blocklists, but lets set it up as a systemd service so it automatically restarts and updates when starting.
 
 # Setting up the service
 
