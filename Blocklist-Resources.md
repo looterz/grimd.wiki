@@ -2,4 +2,4 @@ There are many blocklist resources online, and by default grimd is configured to
 
 ## Setting up CriticalStack with grimd
 
-Setting up criticalstack to work with grimd is easy. Make an account at [intel.criticalstack.com](https://intel.criticalstack.com/) and follow their setup procedure, and afterwards add ```/opt/criticalstack``` to the ```sourcedirs``` array in ```grimd.toml```, and restart grimd.
+Setting up criticalstack to work with grimd is easy. Make an account at [intel.criticalstack.com](https://intel.criticalstack.com/) and follow their setup procedure, and afterwards add ```/opt/criticalstack/``` to the ```sourcedirs``` array in ```grimd.toml```, and restart grimd.
