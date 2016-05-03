@@ -6,7 +6,7 @@ In this guide, I will be using a [Digital Ocean $5/m](https://m.do.co/c/e7ab6ddc
 
 # Installing Requirements
 
-After your droplet is deployed and ready to go, ssh in and lets do some initial setup and grab ufw and nano, you could work with iptables directly but using ufw it's much easier.
+After your droplet is deployed and ready to go, ssh in and lets do some initial setup and grab nano for editing files.
 
 ```
 apt-get update
