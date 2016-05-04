@@ -1,4 +1,4 @@
-# systemd
+## systemd
 Create ```/etc/systemd/services/grimd.service``` and paste in the following.
 
 ```
@@ -90,5 +90,5 @@ restart)
 esac
 ```
 
-# rc.d
+## rc.d
 Example needed.
