@@ -1,3 +1,5 @@
+Some parameters may require your attention, such as path and executable name.
+
 ## systemd
 Create ```/etc/systemd/services/grimd.service``` and paste in the following.
 
