@@ -137,3 +137,15 @@ grimd_stop() {
 
 run_rc_command "$1"
 ```
+or
+```sh
+#!/bin/sh
+daemon="/root/grim/grimd"
+rc_bg=YES
+
+. /etc/rc.d/rc.subr
+
+rc_reload=NO
+
+rc_cmd $1
+```
