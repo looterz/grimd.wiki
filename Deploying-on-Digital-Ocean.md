@@ -65,6 +65,8 @@ Save, and now you can start, stop, restart and run status commands on the grimd 
 service grimd start
 ```
 
+The only thing left to do is setup your clients to use your grimd dns server.
+
 # Security
 
 Now that grimd is setup on your droplet, it's recommended to [secure](https://github.com/looterz/grimd/wiki/Securing-on-linux) the installation from non-whitelisted clients.
