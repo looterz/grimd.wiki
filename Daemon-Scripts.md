@@ -20,7 +20,7 @@ StartLimitInterval=30
 WantedBy=multi-user.target
 ```
 
-# init.d
+## init.d
 Create ```/etc/init.d/grimd``` and paste in the following.
 
 ```bash
