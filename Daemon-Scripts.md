@@ -117,7 +117,7 @@ load_rc_config $name
 
 : ${grimd_user:="root"}
 : ${grimd_enable:="NO"}
-: ${grimd_directory:="/root/grimd"}
+: ${grimd_directory:="/root/grim"}
 
 command="${grimd_directory}/grimd -update"
 
