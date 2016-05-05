@@ -32,14 +32,13 @@ Setup is pretty much complete, the only thing left to do is run grimd and let it
 
 # Setting up the service
 
-Navigate to the systemd service directory and create the grimd service by running the following,
+Create the grimd service by running the following,
 
 ```
-cd /etc/systemd/services
-touch grimd.service
+nano /etc/systemd/system/grimd.service
 ```
 
-Now open the service file in nano and paste in the code for the service below,
+Now paste in the code for the service below,
 
 ```
 [Unit]
