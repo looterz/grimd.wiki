@@ -138,13 +138,15 @@ grimd_stop() {
 run_rc_command "$1"
 ```
 or
-```sh
-#!/bin/sh
-daemon="/root/grim/grimd"
-rc_bg=YES
+```#!/bin/sh
+#
+# OpenBSD
+#
+daemon="<path_to_daemon>"  
 
 . /etc/rc.d/rc.subr
 
+rc_bg=YES
 rc_reload=NO
 
 rc_cmd $1
